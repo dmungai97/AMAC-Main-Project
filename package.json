@@ -1,0 +1,13 @@
+{
+  "name": "amac-main-project",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20 <21",
+    "npm": ">=10 <11"
+  },
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build"
+  }
+}
